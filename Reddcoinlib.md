@@ -1,3 +1,4 @@
+##Packaging info
 #.gitignore
     -python_bitcoinlib.egg-info/
     +dist/
